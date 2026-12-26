@@ -1,10 +1,25 @@
+# Raw and processed datasets
+data/
+processed/
+
+# Virtual environments
 venv/
 .venv/
+
+# Jupyter checkpoints
 .ipynb_checkpoints/
+
+# Python cache
 __pycache__/
 *.pyc
+
+# Secrets
 .env
 .env.*
 .streamlit/secrets.toml
-data/
-processed/
+
+# Backup files
+app_backup.py
+
+# Dashboard data pending sharing approval
+dashboard_data/
