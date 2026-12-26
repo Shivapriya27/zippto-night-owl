@@ -1,0 +1,3 @@
+hour_band,unique_customers,repeat_customers,total_orders,repeat_rate_pct,orders_per_customer
+Day,36352,29155,144383,80.20191461267606,3.971803477112676
+Night,8968,7687,29343,85.71587867975022,3.2719669937555755

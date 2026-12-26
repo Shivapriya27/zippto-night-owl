@@ -21,5 +21,3 @@ __pycache__/
 # Backup files
 app_backup.py
 
-# Dashboard data pending sharing approval
-dashboard_data/

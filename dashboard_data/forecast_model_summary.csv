@@ -1,0 +1,8 @@
+Metric,Value
+Selected Model,Seasonal Naive
+Forecast MAE,19.357142857142858
+Forecast RMSE,27.33260742357795
+Forecast MAPE (%),3.9121208305246236
+Forecast Total Orders,14152
+Average Daily Forecast,505.42857142857144
+Peak Weekday,Wednesday

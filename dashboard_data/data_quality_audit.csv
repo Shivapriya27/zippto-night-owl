@@ -1,0 +1,11 @@
+Metric,Count
+Raw rows,340249
+Duplicate rows removed,3702
+Test orders removed after deduplication,900
+Cancelled orders excluded,8661
+Refund rows retained separately,10005
+Final delivered orders,316981
+Raw UTC timestamps converted,102224
+Unresolved cities recovered using store master,20665
+Remaining duplicate conflicts,0
+Unmatched refunds,0
