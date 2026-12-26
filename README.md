@@ -66,5 +66,4 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The original dataset and individual-level processed records are excluded from the repository. The dashboard uses aggregated data. The original assessment dataset is required to reproduce the notebook analysis.
 
